@@ -4,6 +4,7 @@ My personal collection of reusable agent skills for Claude Code, Cursor, Codex, 
 
 ## Skills
 
+- [Slide Deck](./slide-deck/) — Builds presentation-ready HTML slide decks, one-pagers, and short animated demos.
 - [General Learning Coach](./general-learning-coach/) — Helps me learn through questions and progressive hints instead of jumping straight to answers.
 - [Data Science Research Coach](./ds-research-coach/) — Helps frame ML and business problems, investigate model behavior, design rigorous experiments, and develop independent DS judgment across competitions, research, and work.
 - [Code Ownership](./code-ownership/) — Keeps agent-written changes reviewable with one-slice-at-a-time checkpoints, code-tracing questions, and hands-on practice. [Setup](./code-ownership/README.md).
@@ -69,6 +70,12 @@ Open a project in your agent, then explicitly invoke a skill or ask a question t
 
 ```text
 Use the general-learning-coach skill. Help me reason through this problem with one question at a time and avoid spoilers.
+```
+
+**Slide Deck**
+
+```text
+Use the slide-deck skill. Create a clear HTML slide deck for this topic, following the skill's design and render-check process.
 ```
 
 **Data Science Research Coach**
